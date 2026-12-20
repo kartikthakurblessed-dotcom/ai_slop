@@ -1,64 +1,74 @@
-<!DOCTYPE html>
-<html>
+!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>My Dream School Timetable</title>
+  <title>My Doctor's Appointment</title>
 </head>
 <body>
 
-  <h1>My Dream Timetable</h1>
+  <h1>Doctor's Appointment Form</h1>
+  <p>Please fill in your details below to book a visit with our clinic.</p>
+  <hr>
 
-  <table border="3">
-    <tr>
-      <th>Day</th>
-      <th>Period 1 (9:00 - 10:00)</th>
-      <th>Period 2 (10:00 - 11:00)</th>
-      <th>Break (11:00 - 11:30)</th>
-      <th>Period 3 (11:30 - 12:30)</th>
-      <th>Period 4 (12:30 - 1:30)</th>
-    </tr>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
 
-    <tr>
-      <td>Monday</td>
-      <td>Mathematics</td>
-      <td>Science</td>
-      <td rowspan="5">LUNCH</td>
-      <td>Coding</td>
-      <td>Sports</td>
-    </tr>
+      <label for="patient-name">Full Name</label><br>
+      <input type="text" id="patient-name" name="patient-name"><br><br>
 
-    <tr>
-      <td>Tuesday</td>
-      <td>English</td>
-      <td>Mathematics</td>
-      <td>Art</td>
-      <td>Music</td>
-    </tr>
+      <label for="patient-id">Patient ID</label><br>
+      <input type="password" id="patient-id" name="patient-id"><br><br>
 
-    <tr>
-      <td>Wednesday</td>
-      <td>Science</td>
-      <td>Coding</td>
-      <td>Library</td>
-      <td>Sports</td>
-    </tr>
+      <label for="dob">Date of Birth</label><br>
+      <input type="date" id="dob" name="dob">
+    </fieldset>
+    <br>
 
-    <tr>
-      <td>Thursday</td>
-      <td>Social Studies</td>
-      <td>English</td>
-      <td>Mathematics</td>
-      <td>Art</td>
-    </tr>
+    <fieldset>
+      <legend>Your Visit</legend>
 
-    <tr>
-      <td>Friday</td>
-      <td>Coding</td>
-      <td>Science</td>
-      <td>Music</td>
-      <td>Games</td>
-    </tr>
-  </table>
+      <label for="doctor">Choose a Doctor</label><br>
+      <select id="doctor" name="doctor">
+        <option value="">-- Select a doctor --</option>
+        <option value="dr-ray">Dr. Ray — General</option>
+        <option value="dr-lee">Dr. Lee — Teeth</option>
+        <option value="dr-singh">Dr. Singh — Eyes</option>
+      </select><br><br>
+
+      <label>Reason for Visit</label><br>
+      <input type="radio" id="fever" name="reason" value="fever">
+      <label for="fever">Fever</label><br>
+
+      <input type="radio" id="cold" name="reason" value="cold">
+      <label for="cold">Cold</label><br>
+
+      <input type="radio" id="checkup" name="reason" value="checkup">
+      <label for="checkup">Checkup</label><br>
+
+      <input type="radio" id="tooth-pain" name="reason" value="tooth-pain">
+      <label for="tooth-pain">Tooth Pain</label><br><br>
+
+      <label for="notes">Notes for the Doctor</label><br>
+      <textarea id="notes" name="notes" rows="3" cols="35" placeholder="e.g. I have had a sore throat for 2 days."></textarea>
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Preferred Visit Day</legend>
+
+      <input type="checkbox" id="monday" name="day" value="monday">
+      <label for="monday">Monday</label><br>
+
+      <input type="checkbox" id="wednesday" name="day" value="wednesday">
+      <label for="wednesday">Wednesday</label><br>
+
+      <input type="checkbox" id="friday" name="day" value="friday">
+      <label for="friday">Friday</label>
+    </fieldset>
+    <br>
+
+    <input type="submit" value="Book My Appointment">
+  </form>
 
 </body>
 </html>
